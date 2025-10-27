@@ -1,0 +1,208 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.8 Chrome/140.0.7339.240 Electron/38.4.0 Safari/537.36" version="28.2.8">
+  <diagram name="Page-1" id="rJkq8LrI32a4Jm0W7mjL">
+    <mxGraphModel dx="1234" dy="821" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="530" y="280" width="2240" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="530" y="410" width="2240" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="530" y="540" width="2240" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="530" y="670" width="2240" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-5" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="530" y="800" width="2240" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-6" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="530" y="930" width="2240" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-7" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="530" y="1060" width="2240" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-9" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left;&quot;&gt;Маркетинг и привлечение&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="530" y="220" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-10" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 500; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Продажи в отделениях&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="690" y="220" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-11" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 500; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Продажи онлайн&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="850" y="220" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-12" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left;&quot;&gt;Продажи через кол-центр&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="220" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-13" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left;&quot;&gt;Обслуживание по телефону&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1170" y="220" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-14" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left;&quot;&gt;Управление депозитами&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1330" y="220" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-15" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left;&quot;&gt;Управление кредитами&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1491" y="220" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-16" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left;&quot;&gt;Платежи и текущие счета&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1651" y="220" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-17" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left;&quot;&gt;Ценообразование/ставки&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1811" y="220" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-18" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left;&quot;&gt;Риск-менеджмент&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1971" y="220" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-19" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left;&quot;&gt;Уведомления (SMS)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2131" y="220" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-20" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left;&quot;&gt;Управление документами&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2291" y="220" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-21" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Управление обслуживанием в сети отделений (фронт-офис)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="280" width="200" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-22" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Управление IT&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="410" width="200" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-23" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Управление обслуживанием депозитных продуктов (бэк-офис депозитов)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="540" width="200" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-24" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Управление обслуживанием кредитных продуктов (бэк-офис кредитов)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="670" width="200" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-25" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Кол-центр банка «Стандарт»&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="800" width="200" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-26" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Партнёрский кол-центр&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="930" width="200" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-27" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Команда цифровой трансформации розничного бизнеса&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="1060" width="200" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-29" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left;&quot;&gt;Идентификация/KYC&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2451" y="220" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-30" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left;&quot;&gt;Аналитика/отчётность&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2611" y="220" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-31" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Автоматизированная банковская система (АБС)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="690" y="290" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-32" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Сайт&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="530" y="420" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-33" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Система кол-центра → Автоматизированная банковская система (АБС)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="550" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-34" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;вне перечисленных ИТ‑систем (управленческая аналитика)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2610" y="1070" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-35" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Система кол-центра&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="810" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-38" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Автоматизированная банковская система (АБС)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1331" y="290" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-39" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Автоматизированная банковская система (АБС)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1651" y="290" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-40" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Автоматизированная банковская система (АБС)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2291" y="290" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-41" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Автоматизированная банковская система (АБС)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2451" y="290" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-42" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Автоматизированная банковская система (АБС)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2611" y="290" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-43" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Автоматизированная банковская система (АБС) → СМС‑шлюз телеком-оператора → Телеком-оператор&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2131" y="290" width="160" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-44" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;вне перечисленных ИТ‑систем (ручные инструменты)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1811" y="290" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-45" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Интернет-банк&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="850" y="420" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-46" value="&lt;meta charset=&quot;utf-8&quot;&gt;&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;Система кол-центра&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="420" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-47" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;вне перечисленных ИТ‑систем (ручные инструменты)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1811" y="550" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-48" value="&lt;meta charset=&quot;utf-8&quot;&gt;&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;Система кол-центра&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1170" y="420" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-49" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Автоматизированная банковская система (АБС)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1330" y="420" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-50" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Автоматизированная банковская система (АБС)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1491" y="420" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-51" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Интернет-банк ↔ Автоматизированная банковская система (АБС) (легаси)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1651" y="420" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-52" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Автоматизированная банковская система (АБС)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1971" y="420" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-53" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;вне перечисленных ИТ‑систем (ручные инструменты)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1811" y="420" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-54" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;СМС‑шлюз телеком-оператора → Телеком-оператор&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2131" y="420" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-55" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Автоматизированная банковская система (АБС)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2291" y="420" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-56" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Автоматизированная банковская система (АБС)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2451" y="420" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-57" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Интернет-банк; Автоматизированная банковская система (АБС); Система кол-центра&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2610" y="420" width="160" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-58" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Автоматизированная банковская система (АБС)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1331" y="550" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-59" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Автоматизированная банковская система (АБС) → СМС‑шлюз телеком-оператора → Телеком-оператор&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2131" y="550" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-60" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Автоматизированная банковская система (АБС)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2291" y="550" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-61" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Автоматизированная банковская система (АБС)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2610" y="550" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-62" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Автоматизированная банковская система (АБС)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1500" y="680" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-63" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Автоматизированная банковская система (АБС)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1980" y="680" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-64" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;вне перечисленных ИТ‑систем (ручные инструменты)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1811" y="680" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-65" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Автоматизированная банковская система (АБС)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2291" y="680" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-66" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Автоматизированная банковская система (АБС)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2611" y="680" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-67" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Система кол-центра&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1171" y="810" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-68" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Система партнёрского кол-центра&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="940" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-69" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Система партнёрского кол-центра&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1171" y="940" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JWfNtESxxwzfoZL7LFd_-70" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 13px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;вне перечисленных ИТ‑систем (управленческая аналитика)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1811" y="1070" width="160" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

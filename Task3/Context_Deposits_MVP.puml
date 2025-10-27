@@ -1,0 +1,50 @@
+@startuml
+!includeurl https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Context.puml
+
+LAYOUT_LEFT_RIGHT()
+
+' Persons
+Person(customer, "Клиент", "Пользуется сайтом и интернет-банком")
+Person_Ext(fo_emp, "Сотрудник фронт-офиса", "Работает с клиентом в отделении")
+Person(bo_dep, "Бэк-офис депозитов", "Обрабатывает заявки/ставки")
+Person(bo_cr, "Бэк-офис кредитов", "Поставляет данные риска для спецставок")
+Person(cc_op, "Оператор кол-центра", "Обзванивает лиды и консультирует")
+
+' Systems
+System_Boundary(online, "Онлайн-каналы") {
+System(web, "Сайт", "PHP + React", "Список депозитов, подача заявки (лид)")
+System(ib, "Интернет-банк", "ASP.NET MVC 4.5", "Список депозитов и персональные ставки, подача заявки")
+System(deposvc, "Сервис депозитов", ".NET Web API + MS SQL + Redis", "Каталог/ставки, заявки, OTP/SMS, статусы")
+}
+
+System(cc, "Система кол-центра", "Java Spring Boot + React + PostgreSQL", "Работа с лидами и обращениями")
+System_Boundary(absb, "Контур АБС") {
+System(abs, "АБС", "Oracle + PL/SQL + Delphi-клиент", "Учёт счетов/депозитов, ручная обработка")
+}
+System(sms, "СМС-шлюз", "HTTP/SMPP", "Отправка OTP и уведомлений")
+System_Ext(telco, "Телеком-оператор", "", "Доставка СМС клиенту")
+System_Ext(kafka, "Kafka (интеграционная шина)", "", "Асинхронный обмен событиями")
+System_Ext(email, "Корпоративная почта", "", "Обмен Excel между депо/кред (временный)")
+
+Rel(customer, web, "Просмотр/заявка", "HTTPS")
+Rel(customer, ib, "Работа в ИБ", "HTTPS")
+Rel(web, cc, "Создание лида", "REST/HTTPS")
+Rel(ib, deposvc, "API: продукты/ставки, создание заявок, OTP", "REST/HTTPS mTLS")
+Rel(deposvc, sms, "Отправка OTP/уведомлений", "HTTP/SMPP")
+Rel(sms, telco, "Передача SMS", "")
+Rel(telco, customer, "SMS", "")
+
+Rel(deposvc, kafka, "Публикация событий заявок/статусов", "Kafka")
+Rel(kafka, abs, "Подписка через интеграционный слой", "Kafka")
+Rel(abs, kafka, "Публикация статусов/результатов", "Kafka")
+Rel(kafka, deposvc, "Подписка на статусы", "Kafka")
+
+Rel(bo_dep, abs, "Ручная обработка/согласование", "Delphi-клиент/PL-SQL")
+Rel(bo_cr, bo_dep, "Данные риска/спецставки", "Excel/email")
+Rel(cc_op, cc, "Обработка лида", "Web")
+
+' Примечание: унаследованный прямой доступ ИБ к БД АБС для платежей остаётся, но не используется в новом процессе
+Rel_D(ib, abs, "Легаси: прямой доступ к БД для платежей/счетов", "DB link") #gray
+
+SHOW_LEGEND()
+@enduml

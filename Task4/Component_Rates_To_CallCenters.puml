@@ -1,0 +1,47 @@
+@startuml
+!includeurl https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Component.puml
+LAYOUT_TOP_DOWN()
+
+Container_Boundary(depos, "Сервис депозитов (.NET)") {
+Component(api, "Rates API", ".NET Web API", "GET /rates (read-only), аутентификация/авторизация (RBAC), кэш заголовки")
+Component(catalog, "Rates Catalog", "C#", "Домен ставок: структуры, правила экспонирования, фильтры")
+Component(versioning, "Versioning/Publishing", "C#", "Версионирование, перевод в статус 'опубликовано', аудит")
+Component(importer, "Excel Importer", "C#", "Загрузка XLS/XLSX, валидация")
+Component(exporter, "Rates Exporter", "C#", "Генерация CSV/XLSX, PGP-шифрование, ZIP, контрольные суммы")
+Component(scheduler, "Export Scheduler", "C#", "Планировщик отправок (cron), ретраи при сбоях")
+Component(auth, "AuthN/Z", "C#", "RBAC для депо/кред и сервисных клиентов")
+Component(monitor, "Monitoring/Logging", "", "Метрики, логи, алерты, аудит")
+ComponentDb(db, "Deposits DB", "MS SQL", "Ставки, версии, аудит, журнал отправок")
+Component(cache, "Cache", "Redis", "Кэш ставок/справочников")
+}
+
+System_Ext(cc, "Система кол-центра", "Java + React", "Потребляет ставки через API")
+Component_Ext(cc_cache, "CC Local Cache", "PostgreSQL/Redis", "Кэш на стороне кол-центра")
+System_Ext(smtp, "Корпоративный SMTP", "", "Отправка почты партнёру")
+System_Ext(partner_mail, "Почта партнёра", "", "Получение писем с файлами")
+System_Ext(pgp, "PGP Keys", "", "Публичные ключи партнёра (шифрование)")
+
+Rel(api, catalog, "Чтение/фильтрация ставок")
+Rel(api, versioning, "Проверка статуса публикации")
+Rel(api, cache, "Чтение кэша")
+Rel(catalog, db, "CRUD (ставки)")
+Rel(versioning, db, "CRUD (версии, аудит)")
+Rel(importer, catalog, "Запись ставок")
+Rel(exporter, catalog, "Чтение опубликованных ставок")
+Rel(exporter, pgp, "Получение публичного ключа")
+Rel(scheduler, exporter, "Периодический запуск")
+Rel(exporter, smtp, "Отправка файла", "SMTP/SSL")
+Rel(smtp, partner_mail, "Доставка")
+Rel(api, auth, "Проверка доступа")
+Rel(monitor, api, "Метрики/логи")
+Rel(monitor, exporter, "Метрики/логи")
+Rel(monitor, scheduler, "Метрики/логи")
+Rel(db, monitor, "Аудит/журнал отправок")
+
+Rel(cc, api, "GET /rates", "HTTPS mTLS")
+Rel(cc, cc_cache, "Обновление кэша", "внутр. вызов/ORM")
+
+Rel(cache, db, "Наполнение кэша", "периодический прогрев")
+
+SHOW_LEGEND()
+@enduml

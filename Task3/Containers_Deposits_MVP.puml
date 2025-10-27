@@ -1,0 +1,67 @@
+@startuml
+!includeurl https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Container.puml
+LAYOUT_LEFT_RIGHT()
+
+Person(customer, "Клиент")
+
+System_Boundary(websys, "Сайт") {
+Container(web_fe, "Web Frontend", "React", "UI списка депозитов")
+Container(web_be, "Web Backend", "PHP", "API/сервер сайта")
+}
+
+System_Boundary(ibsys, "Интернет-банк") {
+Container(ib_app, "IB Monolith", "ASP.NET MVC 4.5", "UI/бизнес-логика ИБ")
+ContainerDb(ib_db, "IB DB", "MS SQL", "БД интернет-банка")
+}
+
+System_Boundary(depos, "Сервис депозитов") {
+Container(depo_api, "Deposits API", ".NET Web API", "Каталог/ставки, заявки, OTP/SMS")
+ContainerDb(depo_db, "Deposits DB", "MS SQL", "Реестр ставок, заявки, аудит")
+Container(cache, "Cache", "Redis", "Кэш продуктов/ставок")
+}
+
+System_Boundary(ccsys, "Система кол-центра") {
+Container(cc_app, "CC Backend", "Java Spring Boot", "Управление лидами/обращениями")
+ContainerDb(cc_db, "CC DB", "PostgreSQL", "Данные кол-центра")
+}
+
+System_Boundary(integ, "Интеграция c АБС") {
+Container(abs_int, "ABS Integration Service", "Java Spring Boot", "Обработка событий, вызовы PL/SQL")
+Container(kafka, "Kafka Cluster", "Kafka", "Асинхронная шина")
+}
+
+System_Boundary(absb, "АБС") {
+Container(abs_core, "ABS Core", "Oracle + PL/SQL", "Операционный учёт, депозиты")
+Container(abs_client, "ABS Desktop Client", "Delphi", "Клиентское приложение для бэк-офиса")
+}
+
+Container(sms, "СМС-шлюз", "HTTP/SMPP", "Отправка SMS")
+System_Ext(telco, "Телеком-оператор", "", "")
+
+Rel(customer, web_fe, "Просмотр/заявка", "HTTPS")
+Rel(web_fe, web_be, "Запросы UI", "HTTPS")
+Rel(web_be, cc_app, "Создание лида", "REST/HTTPS")
+
+Rel(customer, ib_app, "Работа в ИБ", "HTTPS")
+Rel(ib_app, depo_api, "Продукты/ставки, создание заявок, OTP", "REST/HTTPS mTLS")
+Rel(depo_api, cache, "Кэширование", "")
+Rel(depo_api, depo_db, "Чтение/запись", "TDS")
+Rel(depo_api, sms, "Отправка OTP/уведомлений", "HTTP/SMPP")
+Rel(sms, telco, "Передача SMS", "")
+Rel(telco, customer, "SMS", "")
+
+Rel(depo_api, kafka, "Публикация событий заявок", "Kafka")
+Rel(kafka, abs_int, "Подписка на события", "Kafka")
+Rel(abs_int, abs_core, "Бизнес-операции/статусы", "")
+Rel(abs_core, abs_int, "Изменения статусов", "")
+Rel(abs_int, kafka, "Публикация статусов", "Kafka")
+Rel(kafka, depo_api, "Подписка на статусы", "Kafka")
+
+Rel(ib_app, ib_db, "ORM/SQL", "TDS")
+Rel(bo_dep, abs_client, "Ручная обработка", "") ' Необязательный актор, если нужен, можно убрать
+
+' Легаси связь ИБ с АБС для платежей/счетов (не используется в новом процессе)
+Rel_D(ib_app, abs_core, "Легаси: прямой доступ/интеграция для платежей", "DB link") #gray
+
+SHOW_LEGEND()
+@enduml
