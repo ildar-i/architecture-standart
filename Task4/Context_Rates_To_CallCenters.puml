@@ -1,0 +1,23 @@
+@startuml
+!includeurl https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Context.puml
+LAYOUT_LEFT_RIGHT()
+
+Person(cc_op, "Оператор кол-центра", "Консультации клиентов")
+Person_Ext(partner_agent, "Агент партнёрского кол-центра", "Работает во внешней системе")
+Person(bo_dep, "Бэк-офис депозитов", "Публикует ставки")
+
+System(deposvc, "Сервис депозитов", ".NET Web API + MS SQL + Redis", "Источник истины по ставкам (версии)")
+System(cc, "Система кол-центра", "Java + React + PostgreSQL", "Подсказки ставок для операторов")
+System_Ext(corp_smtp, "Корпоративный SMTP", "", "Отправка писем")
+System_Ext(partner_mail, "Почтовая система партнёра", "", "Получение файлов ставок")
+System_Ext(pgp_keys, "PGP-ключи", "", "Обмен/хранение публичных ключей")
+
+Rel(bo_dep, deposvc, "Импорт/утверждение ставок", "UI/Excel, HTTPS")
+Rel(cc, deposvc, "Чтение актуальных ставок", "REST/HTTPS mTLS (read-only)")
+Rel(deposvc, corp_smtp, "Экспорт ставок (CSV/XLSX) + PGP", "Email/SMTP")
+Rel(corp_smtp, partner_mail, "Доставка писем со ставками", "SMTP")
+Rel(partner_agent, partner_mail, "Чтение писем/файлов", "")
+Rel(pgp_keys, deposvc, "Использование публичного ключа для шифрования", "")
+
+SHOW_LEGEND()
+@enduml
